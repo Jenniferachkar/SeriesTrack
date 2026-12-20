@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- tts les chaines visibles sont ici (regle du sujet : rien en dur ds le code) -->
+    <string name="app_name">SeriesTrack</string>
+
+    <!-- ecran 1 : liste -->
+    <string name="search_placeholder">Rechercher une série…</string>
+    <string name="search_clear">Effacer la recherche</string>
+    <string name="search_icon">Rechercher</string>
+    <string name="list_popular_title">Séries populaires</string>
+    <string name="list_search_title">Résultats pour « %1$s »</string>
+    <string name="list_empty">Aucune série trouvée pour « %1$s »</string>
+    <string name="list_empty_hint">Essayez avec un autre nom</string>
+    <string name="list_end">Vous avez tout vu !</string>
+    <string name="list_load_more_error">Impossible de charger la suite</string>
+    <string name="list_refresh_error">Actualisation impossible, vérifiez votre connexion</string>
+    <string name="show_card_infos">%1$s · %2$s</string>
+    <string name="unknown">Inconnu</string>
+
+    <!-- ecran 2 : fiche -->
+    <string name="back">Retour</string>
+    <string name="detail_close">Fermer la fiche</string>
+    <string name="detail_no_selection">Aucune série sélectionnée</string>
+    <string name="detail_no_selection_hint">Choisissez une série dans la liste pour voir sa fiche ici</string>
+    <string name="detail_trailer">Voir la bande-annonce</string>
+    <string name="detail_see_more">Voir plus</string>
+    <string name="detail_see_less">Voir moins</string>
+    <string name="detail_start">Début : %1$s</string>
+    <string name="detail_end">Fin : %1$s</string>
+    <string name="detail_end_none">Fin : -</string>
+    <string name="detail_runtime">Durée d\'un épisode : %1$d min</string>
+    <string name="detail_rating">%1$s / 10 (%2$d votes)</string>
+    <string name="detail_no_rating">Pas encore de note</string>
+    <string name="detail_description">Résumé</string>
+    <string name="detail_no_description">Pas de description pour cette série.</string>
+    <string name="detail_next_episode">Prochain épisode</string>
+    <string name="detail_next_episode_value">Saison %1$d, épisode %2$d : %3$s</string>
+    <string name="detail_next_episode_date">Diffusion le %1$s</string>
+    <!-- plurals : Android choisit "one" ou "other" selon le nombre (en francais 0 et 1 = one) -->
+    <plurals name="detail_countdown_days">
+        <item quantity="one">Dans %1$d jour</item>
+        <item quantity="other">Dans %1$d jours</item>
+    </plurals>
+    <plurals name="detail_countdown_hours">
+        <item quantity="one">Dans %1$d heure</item>
+        <item quantity="other">Dans %1$d heures</item>
+    </plurals>
+    <string name="detail_gallery">Galerie</string>
+    <string name="detail_gallery_picture">Image %1$d de la série</string>
+    <string name="detail_episodes">Épisodes (%1$d)</string>
+    <string name="detail_season">Saison %1$d</string>
+    <string name="detail_poster">Affiche de la série %1$s</string>
+
+    <!-- composants communs -->
+    <string name="loading">Chargement…</string>
+    <string name="error_title">Oups, impossible de charger les données</string>
+    <string name="error_retry">Réessayer</string>
+    <!-- messages selon le type d'erreur (cf UiError.kt) -->
+    <string name="error_no_connection">Pas de connexion Internet. Vérifiez le Wi-Fi ou les données mobiles.</string>
+    <string name="error_timeout">Le serveur met trop de temps à répondre. Réessayez dans un instant.</string>
+    <string name="error_server">Le serveur EpisoDate a renvoyé une erreur. Réessayez plus tard.</string>
+    <string name="error_not_found">Cette série n\'existe pas (ou plus) sur EpisoDate.</string>
+    <string name="error_bad_data">Les données reçues sont dans un format inattendu.</string>
+    <string name="error_unknown">Une erreur inconnue est survenue.</string>
+</resources>
