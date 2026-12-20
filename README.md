@@ -29,7 +29,7 @@ Captures faites sur l'émulateur (Pixel « Medium Phone », API 37).
 
 ## Vidéo de démo
 
-👉 [docs/demo.mp4](docs/demo.mp4) (2 min 50, aussi dispo dans la release v1.0)
+[docs/demo.mp4](docs/demo.mp4) (2 min 50, aussi dispo dans la release v1.0)
 
 Ce qu'on y voit, dans l'ordre : chargement (squelette animé) → scroll infini (page 2) → pull-to-refresh → recherche en direct avec debounce → fiche détaillée + résumé dépliable → épisodes par saison (en-têtes collants) → mode avion (snackbar puis écran d'erreur + Réessayer) → mode paysage avec liste et fiche côte à côte.
 
