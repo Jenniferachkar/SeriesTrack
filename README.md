@@ -17,11 +17,11 @@ Projet réalisé **seule** (pas de binôme).
 
 ## Captures d'écran
 
-_(à ajouter : liste populaire, recherche, aucun résultat, erreur, fiche détaillée, mode tablette)_
+Captures faites sur l'émulateur (Pixel « Medium Phone », API 37).
 
-| Liste | Recherche | Fiche |
-|---|---|---|
-| ![liste](docs/liste.png) | ![recherche](docs/recherche.png) | ![fiche](docs/fiche.png) |
+| Liste | Recherche | Fiche | Épisodes |
+|---|---|---|---|
+| ![liste](docs/liste.png) | ![recherche](docs/recherche.png) | ![fiche](docs/fiche.png) | ![episodes](docs/episodes.png) |
 
 | Erreur | Tablette / paysage |
 |---|---|
@@ -29,7 +29,9 @@ _(à ajouter : liste populaire, recherche, aucun résultat, erreur, fiche détai
 
 ## Vidéo de démo
 
-_(lien à ajouter)_
+👉 [docs/demo.mp4](docs/demo.mp4) (2 min 50, aussi dispo dans la release v1.0)
+
+Ce qu'on y voit, dans l'ordre : chargement (squelette animé) → scroll infini (page 2) → pull-to-refresh → recherche en direct avec debounce → fiche détaillée + résumé dépliable → épisodes par saison (en-têtes collants) → mode avion (snackbar puis écran d'erreur + Réessayer) → mode paysage avec liste et fiche côte à côte.
 
 ## APK
 
